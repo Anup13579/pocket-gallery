@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Pocket Gallery",
+    "slug": "pocket-gallery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": { "backgroundColor": "#F6F3ED" },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#F6F3ED" } },
+    "plugins": ["expo-sqlite"]
+  }
+}
